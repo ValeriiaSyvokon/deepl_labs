@@ -467,7 +467,7 @@ lab4/
 Після розміщення `lab3_model.pt`, `split.csv` та локального набору даних у структурі, наведеній вище, команду потрібно запускати з кореня репозиторію:
 
 ```powershell
-uv run --project lab4 python lab4/main.py --model lab4/lab3_model.pt --split lab4/split.csv --data-root lab4/data-root
+uv run --project lab4 python main.py --model "lab3_model.pt" --split "split.csv" --data-root "data-root"
 ```
 
 Скрипт виконує всі обчислювальні етапи пунктів 1–5, перевіряє контрольні значення поділу та калібрувальної вибірки, створює ONNX-файли, оцінює якість, аналізує ваги й вимірює затримку. Підсумкові результати та параметри середовища зберігаються в `lab4_results.json`.
